@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Today · Todo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell" aria-label="Todo app">
+      <header class="shell__header">
+        <div>
+          <p class="shell__eyebrow">Today is <span id="today-date"></span></p>
+          <h1 class="shell__title">Things to do</h1>
+        </div>
+        <p id="count" class="shell__count" aria-live="polite">0 items</p>
+      </header>
+
+      <section class="panel">
+        <form id="todo-form" class="panel__input-row" autocomplete="off">
+          <button class="panel__plus" type="submit" aria-label="Add task">
+            ＋
+          </button>
+          <input
+            id="newTodo"
+            type="text"
+            class="panel__input"
+            placeholder="New reminder"
+            aria-label="New task"
+          />
+          <input
+            id="newDeadline"
+            type="date"
+            class="panel__date"
+            aria-label="Deadline (optional)"
+          />
+        </form>
+
+        <ul id="list" class="panel__list" aria-live="polite"></ul>
+        <div id="empty" class="panel__empty">No tasks yet.</div>
+      </section>
+
+      <footer class="shell__footer">Made By Love ❤️</footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
